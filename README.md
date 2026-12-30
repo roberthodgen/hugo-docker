@@ -7,6 +7,35 @@ Small images based on alpine (final size about 26MB and 30MB for extended).
 
 Pull the latest image, or see other (Images)[#images] below:
 
+### Updating to latest Hugo version
+
+The repo includes a skill and script to automatically create a new version:
+
+```bash
+# 1. Ensure Docker Hub login
+docker login
+
+# 2. Run the update script
+./scripts/update-hugo-version.sh
+```
+
+The script will:
+- Fetch the latest Hugo release from GitHub
+- Create `VERSION/` and `VERSION-extended/` with Dockerfile and Makefile
+- Build both images
+- Push `roberthodgen/hugo:VERSION` and `roberthodgen/hugo:VERSION-extended`
+
+After running, update `README.md` with the new image entries and commit with a conventional message, e.g.:
+
+```bash
+git add .
+git commit -m "feat(hugo): add vX.Y.Z"
+```
+
+The skill is documented in `skills/update-hugo-version.md`.
+
+Pull the latest image, or see other (Images)[#images] below:
+
 ```
 $ docker pull roberthodgen/hugo
 ```
@@ -64,3 +93,11 @@ Hugo 0.53 https://github.com/gohugoio/hugo/releases/tag/v0.53
 ### `roberthodgen/hugo:0.53-extended`
 
 Hugo 0.53 Extended https://github.com/gohugoio/hugo/releases/tag/v0.53
+
+### `roberthodgen/hugo:0.173.2`, `roberthodgen/hugo:latest`
+
+Hugo 0.173.2 https://github.com/gohugoio/hugo/releases/tag/v0.173.2
+
+### `roberthodgen/hugo:0.173.2-extended`
+
+Hugo 0.173.2 Extended https://github.com/gohugoio/hugo/releases/tag/v0.173.2
