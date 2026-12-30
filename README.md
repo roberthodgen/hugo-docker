@@ -64,3 +64,11 @@ Hugo 0.53 https://github.com/gohugoio/hugo/releases/tag/v0.53
 ### `roberthodgen/hugo:0.53-extended`
 
 Hugo 0.53 Extended https://github.com/gohugoio/hugo/releases/tag/v0.53
+
+### `roberthodgen/hugo:0.173.2`, `roberthodgen/hugo:latest`
+
+Hugo 0.173.2 https://github.com/gohugoio/hugo/releases/tag/v0.173.2
+
+### `roberthodgen/hugo:0.173.2-extended`
+
+Hugo 0.173.2 Extended https://github.com/gohugoio/hugo/releases/tag/v0.173.2
